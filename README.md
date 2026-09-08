@@ -1,16 +1,110 @@
-## Hi there 👋
+# Hi, I'm Sagnik Ghosh 👋
 
-<!--
-**zedf04/zedf04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | AI/ML | Data Science | Python | Java
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in **Artificial Intelligence, Machine Learning, and Data Science**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical projects that use data, machine learning, and software development to solve real-world problems.
+
+---
+
+## 🚀 Featured Projects
+
+### 📊 Customer Retention Analysis & Churn Prediction
+
+A data science and machine learning project focused on understanding customer behavior and predicting customer churn.
+
+**Focus:**
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Customer behavior analysis
+- Feature engineering
+- Machine learning for churn prediction
+- Model evaluation
+
+**Technologies:** Python | Pandas | NumPy | Matplotlib | Scikit-learn
+
+---
+
+### 📰 Fake News Detection
+
+A machine learning project focused on classifying news articles as real or fake using natural language processing and machine learning techniques.
+
+**Focus:**
+- Text preprocessing
+- Natural Language Processing (NLP)
+- Feature extraction
+- Machine learning classification
+- Model evaluation
+
+**Technologies:** Python | NLP | Scikit-learn | Pandas | NumPy
+
+---
+
+## 🔨 Currently Building
+
+### 🤖 AI Data Analyzer
+
+An AI-powered data analysis tool designed to make exploring and understanding datasets easier.
+
+**Currently working on:**
+- Data processing and analysis
+- Automated insights
+- Data visualization
+- AI-assisted analysis
+- Building the application architecture
+
+**Status:** 🚧 In Progress
+
+---
+
+## 🧠 Currently Learning & Improving
+
+- Machine Learning
+- Deep Learning
+- Data Science
+- Natural Language Processing
+- SQL & Databases
+- Data Structures & Algorithms
+
+---
+
+## 🛠️ Technical Skills
+
+### Languages
+`Python` `Java` `SQL`
+
+### Data Science & Machine Learning
+`Pandas` `NumPy` `Matplotlib` `Scikit-learn`
+
+### Backend Development
+`Spring Boot` `REST APIs`
+
+### Tools
+`Git` `GitHub` `VS Code` `IntelliJ IDEA`
+
+---
+
+## 💻 Problem Solving
+
+Currently strengthening my problem-solving and algorithmic skills through:
+
+- **LeetCode Top Interview 150**
+- Data Structures & Algorithms
+- Algorithmic problem solving
+
+---
+
+## 🎯 Current Goal
+
+Build strong foundations in **AI/ML and Data Science**, develop meaningful real-world projects, and prepare for opportunities in **AI/ML, Data Science, and Software Engineering**.
+
+---
+
+## 📫 Connect With Me
+
+- **LinkedIn:** Add your LinkedIn profile here
+
+---
+
+⭐ Thanks for visiting my profile!
