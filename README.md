@@ -66,6 +66,7 @@ An AI-powered data analysis tool designed to make exploring and understanding da
 - Natural Language Processing
 - SQL & Databases
 - Data Structures & Algorithms
+- Spring Boot & Backend development
 
 ---
 
@@ -81,7 +82,7 @@ An AI-powered data analysis tool designed to make exploring and understanding da
 `Spring Boot` `REST APIs`
 
 ### Tools
-`Git` `GitHub` `VS Code` `IntelliJ IDEA`
+`Git` `GitHub` `PyCharm` `IntelliJ IDEA` `Datagrip` 
 
 ---
 
@@ -103,7 +104,7 @@ Build strong foundations in **AI/ML and Data Science**, develop meaningful real-
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** Add your LinkedIn profile here
+- **LinkedIn:**: www.linkedin.com/in/sagnik-ghosh-68774641a
 
 ---
 
