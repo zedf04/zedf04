@@ -1,6 +1,6 @@
 # Hi, I'm Sagnik Ghosh 👋
 
-### Computer Science Student | AI/ML | Data Science | Python | Java
+### Computer Science Student | AI/ML | Data Science | Python 
 
 I'm a Computer Science student interested in **Artificial Intelligence, Machine Learning, and Data Science**.
 
@@ -21,23 +21,6 @@ A data science and machine learning project focused on understanding customer be
 - Feature engineering
 - Machine learning for churn prediction
 - Model evaluation
-
-**Technologies:** Python | Pandas | NumPy | Matplotlib | Scikit-learn
-
----
-
-### 📰 Fake News Detection
-
-A machine learning project focused on classifying news articles as real or fake using natural language processing and machine learning techniques.
-
-**Focus:**
-- Text preprocessing
-- Natural Language Processing (NLP)
-- Feature extraction
-- Machine learning classification
-- Model evaluation
-
-**Technologies:** Python | NLP | Scikit-learn | Pandas | NumPy
 
 ---
 
@@ -66,20 +49,21 @@ An AI-powered data analysis tool designed to make exploring and understanding da
 - Natural Language Processing
 - SQL & Databases
 - Data Structures & Algorithms
-- Spring Boot & Backend development
+- Generataive AI
+- Web Development
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Languages
-`Python` `Java` `SQL`
+`Python` `SQL`
 
 ### Data Science & Machine Learning
 `Pandas` `NumPy` `Matplotlib` `Scikit-learn`
 
 ### Backend Development
-`Spring Boot` `REST APIs`
+ `FAST APIs`
 
 ### Tools
 `Git` `GitHub` `PyCharm` `IntelliJ IDEA` `Datagrip` 
