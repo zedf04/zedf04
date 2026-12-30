@@ -66,7 +66,7 @@ An AI-powered data analysis tool designed to make exploring and understanding da
  `FAST APIs`
 
 ### Tools
-`Git` `GitHub` `PyCharm` `IntelliJ IDEA` `Datagrip` 
+`Git` `GitHub` `PyCharm`  `Datagrip` 
 
 ---
 
